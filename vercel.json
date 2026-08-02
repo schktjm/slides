@@ -4,7 +4,7 @@
     { "source": "/why-a11y-tickets-keep-stacking-up", "destination": "/why-a11y-tickets-keep-stacking-up/", "permanent": false }
   ],
   "rewrites": [
-    { "source": "/chart-accessibility-explored/:path*", "destination": "https://chart-accessibility-explored.vercel.app/chart-accessibility-explored/:path*" },
-    { "source": "/why-a11y-tickets-keep-stacking-up/:path*", "destination": "https://why-a11y-tickets-keep-stacking-up.vercel.app/why-a11y-tickets-keep-stacking-up/:path*" }
+    { "source": "/chart-accessibility-explored/(.*)", "destination": "https://chart-accessibility-explored.vercel.app/chart-accessibility-explored/$1" },
+    { "source": "/why-a11y-tickets-keep-stacking-up/(.*)", "destination": "https://why-a11y-tickets-keep-stacking-up.vercel.app/why-a11y-tickets-keep-stacking-up/$1" }
   ]
 }

@@ -1,10 +1,12 @@
 {
   "redirects": [
     { "source": "/chart-accessibility-explored", "destination": "/chart-accessibility-explored/", "permanent": false },
-    { "source": "/why-a11y-tickets-keep-stacking-up", "destination": "/why-a11y-tickets-keep-stacking-up/", "permanent": false }
+    { "source": "/why-a11y-tickets-keep-stacking-up", "destination": "/why-a11y-tickets-keep-stacking-up/", "permanent": false },
+    { "source": "/getting-started-with-a11y", "destination": "/getting-started-with-a11y/", "permanent": false }
   ],
   "rewrites": [
     { "source": "/chart-accessibility-explored/(.*)", "destination": "https://chart-accessibility-explored.vercel.app/chart-accessibility-explored/$1" },
-    { "source": "/why-a11y-tickets-keep-stacking-up/(.*)", "destination": "https://why-a11y-tickets-keep-stacking-up.vercel.app/why-a11y-tickets-keep-stacking-up/$1" }
+    { "source": "/why-a11y-tickets-keep-stacking-up/(.*)", "destination": "https://why-a11y-tickets-keep-stacking-up.vercel.app/why-a11y-tickets-keep-stacking-up/$1" },
+    { "source": "/getting-started-with-a11y/(.*)", "destination": "https://getting-started-with-a11y.vercel.app/getting-started-with-a11y/$1" }
   ]
 }
